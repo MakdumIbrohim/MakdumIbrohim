@@ -27,38 +27,38 @@
     @keyframes matrix-stream { 0% { transform: translateY(0); } 100% { transform: translateY(340px); } }
     @keyframes sakura-flutter { 0% { transform: translate(0,-20px) rotate(0deg); opacity: 0; } 10% { opacity: 0.9; } 50% { transform: translate(28px,150px) rotate(180deg); } 90% { opacity: 0.9; } 100% { transform: translate(-12px,320px) rotate(360deg); opacity: 0; } }
     @keyframes ball-motion {
-      0.0% { transform: translate(473.2px, 247px); }
-      7.14% { transform: translate(473.2px, 247px); }
-      14.29% { transform: translate(473.2px, 247px); }
-      21.43% { transform: translate(473.2px, 247px); }
-      28.57% { transform: translate(473.2px, 247px); }
-      35.71% { transform: translate(473.2px, 247px); }
-      42.86% { transform: translate(473.2px, 247px); }
-      50.0% { transform: translate(473.2px, 247px); }
-      57.14% { transform: translate(473.2px, 247px); }
-      64.29% { transform: translate(473.2px, 247px); }
-      71.43% { transform: translate(473.2px, 247px); }
-      78.57% { transform: translate(473.2px, 247px); }
-      85.71% { transform: translate(473.2px, 247px); }
-      92.86% { transform: translate(473.2px, 247px); }
-      100.0% { transform: translate(473.2px, 247px); }
+      0.0% { transform: translate(554.3px, 247px); }
+      7.14% { transform: translate(554.3px, 247px); }
+      14.29% { transform: translate(554.3px, 247px); }
+      21.43% { transform: translate(554.3px, 247px); }
+      28.57% { transform: translate(554.3px, 247px); }
+      35.71% { transform: translate(554.3px, 247px); }
+      42.86% { transform: translate(554.3px, 247px); }
+      50.0% { transform: translate(554.3px, 247px); }
+      57.14% { transform: translate(554.3px, 247px); }
+      64.29% { transform: translate(554.3px, 247px); }
+      71.43% { transform: translate(554.3px, 247px); }
+      78.57% { transform: translate(554.3px, 247px); }
+      85.71% { transform: translate(554.3px, 247px); }
+      92.86% { transform: translate(554.3px, 247px); }
+      100.0% { transform: translate(554.3px, 247px); }
     }
     @keyframes paddle-motion {
-      0.0% { transform: translate(435.7px, 255px); }
-      7.14% { transform: translate(435.7px, 255px); }
-      14.29% { transform: translate(435.7px, 255px); }
-      21.43% { transform: translate(435.7px, 255px); }
-      28.57% { transform: translate(435.7px, 255px); }
-      35.71% { transform: translate(435.7px, 255px); }
-      42.86% { transform: translate(435.7px, 255px); }
-      50.0% { transform: translate(435.7px, 255px); }
-      57.14% { transform: translate(435.7px, 255px); }
-      64.29% { transform: translate(435.7px, 255px); }
-      71.43% { transform: translate(435.7px, 255px); }
-      78.57% { transform: translate(435.7px, 255px); }
-      85.71% { transform: translate(435.7px, 255px); }
-      92.86% { transform: translate(435.7px, 255px); }
-      100.0% { transform: translate(435.7px, 255px); }
+      0.0% { transform: translate(516.8px, 255px); }
+      7.14% { transform: translate(516.8px, 255px); }
+      14.29% { transform: translate(516.8px, 255px); }
+      21.43% { transform: translate(516.8px, 255px); }
+      28.57% { transform: translate(516.8px, 255px); }
+      35.71% { transform: translate(516.8px, 255px); }
+      42.86% { transform: translate(516.8px, 255px); }
+      50.0% { transform: translate(516.8px, 255px); }
+      57.14% { transform: translate(516.8px, 255px); }
+      64.29% { transform: translate(516.8px, 255px); }
+      71.43% { transform: translate(516.8px, 255px); }
+      78.57% { transform: translate(516.8px, 255px); }
+      85.71% { transform: translate(516.8px, 255px); }
+      92.86% { transform: translate(516.8px, 255px); }
+      100.0% { transform: translate(516.8px, 255px); }
     }
     @keyframes trail-0 {
       0.0%, 100.0% { opacity: 0; }
@@ -171,31 +171,31 @@
   </defs>
   <rect class="bg" width="100%" height="100%" />
   <path d="M 45,28 A 16,16 0 1,0 72,55 A 20,20 0 1,1 45,28 Z" fill="#fff4bd" opacity="0.95" />
-  <rect x="80.1" y="33.9" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
-  <rect x="135.9" y="144.2" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.3s;" />
-  <rect x="200.8" y="12.7" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.6s;" />
-  <rect x="188.8" y="217.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.9s;" />
-  <rect x="472.3" y="20.5" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 1.2s;" />
-  <rect x="80.2" y="253.2" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 1.5s;" />
-  <rect x="516.7" y="66.6" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.0s;" />
-  <rect x="127.1" y="33.9" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.3s;" />
-  <rect x="270.5" y="127.4" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.6s;" />
-  <rect x="297.4" y="180.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.9s;" />
-  <rect x="169.2" y="60.2" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 1.2s;" />
-  <rect x="257.3" y="58.4" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 1.5s;" />
-  <rect x="630.2" y="62.6" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
-  <rect x="572.2" y="190.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.3s;" />
-  <rect x="429.2" y="112.9" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.6s;" />
-  <rect x="505.1" y="226.4" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.9s;" />
-  <rect x="339.6" y="247.1" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 1.2s;" />
-  <rect x="282.9" y="21.2" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 1.5s;" />
-  <rect x="420.5" y="71.1" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.0s;" />
-  <rect x="130.3" y="238.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.3s;" />
-  <rect x="330.3" y="157.4" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.6s;" />
-  <rect x="274.5" y="253.1" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.9s;" />
-  <rect x="391.8" y="208.1" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 1.2s;" />
-  <rect x="512.8" y="125.6" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 1.5s;" />
-  <rect x="17.0" y="157.0" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
+  <rect x="506.2" y="195.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
+  <rect x="416.3" y="106.3" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.3s;" />
+  <rect x="481.9" y="200.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.6s;" />
+  <rect x="60.8" y="174.1" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.9s;" />
+  <rect x="344.2" y="199.7" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 1.2s;" />
+  <rect x="566.9" y="76.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 1.5s;" />
+  <rect x="614.6" y="116.9" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.0s;" />
+  <rect x="217.9" y="184.0" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.3s;" />
+  <rect x="483.7" y="187.0" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.6s;" />
+  <rect x="312.2" y="116.9" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.9s;" />
+  <rect x="193.4" y="170.0" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 1.2s;" />
+  <rect x="141.0" y="212.7" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 1.5s;" />
+  <rect x="542.1" y="204.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
+  <rect x="280.8" y="220.1" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.3s;" />
+  <rect x="102.3" y="183.0" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.6s;" />
+  <rect x="170.2" y="109.6" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.9s;" />
+  <rect x="254.3" y="122.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 1.2s;" />
+  <rect x="576.8" y="172.6" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 1.5s;" />
+  <rect x="362.1" y="8.2" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 0.0s;" />
+  <rect x="126.6" y="9.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 0.3s;" />
+  <rect x="21.7" y="252.1" width="2" height="2" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.6s;" />
+  <rect x="149.3" y="44.8" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.0s ease-in-out infinite 0.9s;" />
+  <rect x="296.1" y="154.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.4s ease-in-out infinite 1.2s;" />
+  <rect x="388.3" y="169.6" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 2.8s ease-in-out infinite 1.5s;" />
+  <rect x="485.8" y="102.5" width="1" height="1" fill="#dbe7ff" style="animation: star-twinkle 1.6s ease-in-out infinite 0.0s;" />
   <g style="animation: cloud-loop 26.0s linear infinite 0.0s; opacity: 0.42;">
     <rect x="0" y="150.8" width="59.4" height="19.8" rx="9.9" fill="#334b82" stroke="#1c2d54" stroke-width="1" />
     <circle cx="18.7" cy="156.3" r="12.1" fill="#334b82" stroke="#1c2d54" stroke-width="1" />
